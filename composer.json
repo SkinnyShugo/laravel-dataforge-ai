@@ -1,0 +1,50 @@
+{
+    "name": "skinny/laravel-dataforge-ai",
+    "description": "AI-assisted data profiling, mapping, transformation, and data product publishing for Laravel.",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Skinny\\DataForgeAI\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Skinny\\DataForgeAI\\Tests\\": "tests/"
+        }
+    },
+    "require": {
+        "php": "^8.2",
+        "ext-json": "*",
+        "google/apiclient": "^2.18",
+        "illuminate/bus": "^11.0|^12.0",
+        "illuminate/console": "^11.0|^12.0",
+        "illuminate/database": "^11.0|^12.0",
+        "illuminate/http": "^11.0|^12.0",
+        "illuminate/process": "^11.0|^12.0",
+        "illuminate/queue": "^11.0|^12.0",
+        "illuminate/support": "^11.0|^12.0",
+        "illuminate/validation": "^11.0|^12.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0|^10.0",
+        "phpunit/phpunit": "^10.5|^11.0",
+        "laravel/pint": "^1.18"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Skinny\\DataForgeAI\\DataForgeAIServiceProvider"
+            ],
+            "aliases": {
+                "DataForge": "Skinny\\DataForgeAI\\Facades\\DataForge"
+            }
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit",
+        "format": "vendor/bin/pint"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
